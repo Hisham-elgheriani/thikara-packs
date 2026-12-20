@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "id": "calm-patterns",
+      "name": {
+        "ar": "زخارف هادئة",
+        "en": "Calm patterns"
+      },
+      "images": [
+        {
+          "id": "pattern-teal-1",
+          "file": "pattern-teal-1.jpg",
+          "thumb": "pattern-teal-1-thumb.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 97727
+        },
+        {
+          "id": "pattern-sand-1",
+          "file": "pattern-sand-1.jpg",
+          "thumb": "pattern-sand-1-thumb.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 75492
+        },
+        {
+          "id": "pattern-night-1",
+          "file": "pattern-night-1.jpg",
+          "thumb": "pattern-night-1-thumb.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 91985
+        },
+        {
+          "id": "pattern-green-1",
+          "file": "pattern-green-1.jpg",
+          "thumb": "pattern-green-1-thumb.jpg",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 100118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "reciters": [
+    {
+      "id": "muaiqly",
+      "nameAr": "ماهر المعيقلي",
+      "nameEn": "Maher Al-Muaiqly",
+      "riwayaAr": "حفص عن عاصم",
+      "riwayaEn": "Hafs",
+      "bundled": true,
+      "packs": {}
+    },
+    {
+      "id": "quniwa",
+      "nameAr": "الأمين محمد قنيوة",
+      "nameEn": "Al-Amin Mohamed Quniwa",
+      "riwayaAr": "قالون",
+      "riwayaEn": "Qalun",
+      "bundled": false,
+      "packs": {
+        "tahfiz": {
+          "zipAsset": "tahfiz-quniwa.zip",
+          "manifestAsset": "tahfiz-quniwa-manifest.json",
+          "release": "tahfiz-v1",
+          "version": 1,
+          "sizeBytes": 60294666,
+          "clipCount": 1178
+        },
+        "surahs": {
+          "zipAsset": "surahs-quniwa.zip",
+          "manifestAsset": "surahs-quniwa-manifest.json",
+          "release": "packs-v1",
+          "version": 1,
+          "sizeBytes": 22072426,
+          "clipCount": 166
+        },
+        "ruqyah": {
+          "zipAsset": "ruqyah-quniwa.zip",
+          "manifestAsset": "ruqyah-quniwa-manifest.json",
+          "release": "packs-v1",
+          "version": 1,
+          "sizeBytes": 13019156,
+          "clipCount": 83
+        }
+      }
+    },
+    {
+      "id": "dokali",
+      "nameAr": "الدوكالي محمد العالم",
+      "nameEn": "Al-Dokali Mohamed Al-Alem",
+      "riwayaAr": "قالون",
+      "riwayaEn": "Qalun",
+      "bundled": false,
+      "packs": {
+        "tahfiz": {
+          "zipAsset": "tahfiz-dokali.zip",
+          "manifestAsset": "tahfiz-dokali-manifest.json",
+          "release": "tahfiz-v1",
+          "version": 1,
+          "sizeBytes": 54012950,
+          "clipCount": 1178
+        },
+        "surahs": {
+          "zipAsset": "surahs-dokali.zip",
+          "manifestAsset": "surahs-dokali-manifest.json",
+          "release": "packs-v1",
+          "version": 1,
+          "sizeBytes": 20835554,
+          "clipCount": 166
+        },
+        "ruqyah": {
+          "zipAsset": "ruqyah-dokali.zip",
+          "manifestAsset": "ruqyah-dokali-manifest.json",
+          "release": "packs-v1",
+          "version": 1,
+          "sizeBytes": 11617998,
+          "clipCount": 109
+        }
+      }
+    },
+    {
+      "id": "sudais",
+      "nameAr": "عبد الرحمن السديس",
+      "nameEn": "Abdul Rahman Al-Sudais",
+      "riwayaAr": "حفص عن عاصم",
+      "riwayaEn": "Hafs",
+      "bundled": false,
+      "packs": {
+        "tahfiz": {
+          "zipAsset": "tahfiz-sudais.zip",
+          "manifestAsset": "tahfiz-sudais-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        },
+        "surahs": {
+          "zipAsset": "surahs-sudais.zip",
+          "manifestAsset": "surahs-sudais-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        },
+        "ruqyah": {
+          "zipAsset": "ruqyah-sudais.zip",
+          "manifestAsset": "ruqyah-sudais-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        }
+      }
+    },
+    {
+      "id": "hudhaify",
+      "nameAr": "علي بن عبد الرحمن الحذيفي",
+      "nameEn": "Ali Al-Hudhaify",
+      "riwayaAr": "قالون",
+      "riwayaEn": "Qalun",
+      "bundled": false,
+      "packs": {
+        "tahfiz": {
+          "zipAsset": "tahfiz-hudhaify.zip",
+          "manifestAsset": "tahfiz-hudhaify-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        },
+        "surahs": {
+          "zipAsset": "surahs-hudhaify.zip",
+          "manifestAsset": "surahs-hudhaify-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        },
+        "ruqyah": {
+          "zipAsset": "ruqyah-hudhaify.zip",
+          "manifestAsset": "ruqyah-hudhaify-manifest.json",
+          "release": "tahfiz-v2",
+          "version": 2,
+          "sizeBytes": 0,
+          "clipCount": 0
+        }
+      }
+    }
+  ]
+}
