@@ -41,6 +41,79 @@
           "bytes": 100118
         }
       ]
+    },
+    {
+      "id": "islamic-frames",
+      "name": {
+        "ar": "إطارات إسلامية",
+        "en": "Islamic frames"
+      },
+      "images": [
+        {
+          "id": "frame-cream-1",
+          "file": "frame-cream-1.jpg",
+          "thumb": "frame-cream-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 128512
+        },
+        {
+          "id": "frame-navy-1",
+          "file": "frame-navy-1.jpg",
+          "thumb": "frame-navy-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 139401
+        },
+        {
+          "id": "frame-green-1",
+          "file": "frame-green-1.jpg",
+          "thumb": "frame-green-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 229932
+        },
+        {
+          "id": "frame-teal-1",
+          "file": "frame-teal-1.jpg",
+          "thumb": "frame-teal-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 130926
+        },
+        {
+          "id": "frame-burgundy-1",
+          "file": "frame-burgundy-1.jpg",
+          "thumb": "frame-burgundy-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 261615
+        },
+        {
+          "id": "frame-mosque-1",
+          "file": "frame-mosque-1.jpg",
+          "thumb": "frame-mosque-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 130110
+        },
+        {
+          "id": "frame-green-2",
+          "file": "frame-green-2.jpg",
+          "thumb": "frame-green-2-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 157332
+        },
+        {
+          "id": "frame-navy-2",
+          "file": "frame-navy-2.jpg",
+          "thumb": "frame-navy-2-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 130745
+        }
+      ]
     }
   ]
 }
