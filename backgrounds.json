@@ -114,6 +114,47 @@
           "bytes": 130745
         }
       ]
+    },
+    {
+      "id": "nature",
+      "name": {
+        "ar": "طبيعة",
+        "en": "Nature"
+      },
+      "images": [
+        {
+          "id": "nature-desert-1",
+          "file": "nature-desert-1.jpg",
+          "thumb": "nature-desert-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 175978
+        },
+        {
+          "id": "nature-olive-1",
+          "file": "nature-olive-1.jpg",
+          "thumb": "nature-olive-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 199783
+        },
+        {
+          "id": "nature-lake-1",
+          "file": "nature-lake-1.jpg",
+          "thumb": "nature-lake-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 190254
+        },
+        {
+          "id": "nature-valley-1",
+          "file": "nature-valley-1.jpg",
+          "thumb": "nature-valley-1-thumb.jpg",
+          "width": 896,
+          "height": 1120,
+          "bytes": 231821
+        }
+      ]
     }
   ]
 }
