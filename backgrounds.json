@@ -153,6 +153,247 @@
           "width": 896,
           "height": 1120,
           "bytes": 231821
+        },
+        {
+          "id": "nature-01",
+          "file": "nature-01.jpg",
+          "thumb": "nature-01-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 283552
+        },
+        {
+          "id": "nature-02",
+          "file": "nature-02.jpg",
+          "thumb": "nature-02-thumb.jpg",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 207550
+        },
+        {
+          "id": "nature-03",
+          "file": "nature-03.jpg",
+          "thumb": "nature-03-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 251116
+        },
+        {
+          "id": "nature-04",
+          "file": "nature-04.jpg",
+          "thumb": "nature-04-thumb.jpg",
+          "width": 1013,
+          "height": 1600,
+          "bytes": 179972
+        },
+        {
+          "id": "nature-05",
+          "file": "nature-05.jpg",
+          "thumb": "nature-05-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 359209
+        },
+        {
+          "id": "nature-06",
+          "file": "nature-06.jpg",
+          "thumb": "nature-06-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 99063
+        },
+        {
+          "id": "nature-07",
+          "file": "nature-07.jpg",
+          "thumb": "nature-07-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 420092
+        },
+        {
+          "id": "nature-08",
+          "file": "nature-08.jpg",
+          "thumb": "nature-08-thumb.jpg",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 159721
+        },
+        {
+          "id": "nature-09",
+          "file": "nature-09.jpg",
+          "thumb": "nature-09-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 128643
+        },
+        {
+          "id": "nature-10",
+          "file": "nature-10.jpg",
+          "thumb": "nature-10-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 366670
+        },
+        {
+          "id": "nature-11",
+          "file": "nature-11.jpg",
+          "thumb": "nature-11-thumb.jpg",
+          "width": 1280,
+          "height": 1600,
+          "bytes": 551330
+        },
+        {
+          "id": "nature-12",
+          "file": "nature-12.jpg",
+          "thumb": "nature-12-thumb.jpg",
+          "width": 900,
+          "height": 1600,
+          "bytes": 282613
+        },
+        {
+          "id": "nature-13",
+          "file": "nature-13.jpg",
+          "thumb": "nature-13-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 456603
+        },
+        {
+          "id": "nature-14",
+          "file": "nature-14.jpg",
+          "thumb": "nature-14-thumb.jpg",
+          "width": 1068,
+          "height": 1600,
+          "bytes": 91761
+        },
+        {
+          "id": "nature-15",
+          "file": "nature-15.jpg",
+          "thumb": "nature-15-thumb.jpg",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 118274
+        },
+        {
+          "id": "nature-16",
+          "file": "nature-16.jpg",
+          "thumb": "nature-16-thumb.jpg",
+          "width": 1280,
+          "height": 1600,
+          "bytes": 427241
+        }
+      ]
+    },
+    {
+      "id": "mushaf",
+      "name": {
+        "ar": "مصاحف",
+        "en": "Mushafs"
+      },
+      "images": [
+        {
+          "id": "mushaf-02",
+          "file": "mushaf-02.jpg",
+          "thumb": "mushaf-02-thumb.jpg",
+          "width": 900,
+          "height": 1600,
+          "bytes": 193424
+        },
+        {
+          "id": "mushaf-04",
+          "file": "mushaf-04.jpg",
+          "thumb": "mushaf-04-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 167848
+        },
+        {
+          "id": "mushaf-05",
+          "file": "mushaf-05.jpg",
+          "thumb": "mushaf-05-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 171117
+        },
+        {
+          "id": "mushaf-06",
+          "file": "mushaf-06.jpg",
+          "thumb": "mushaf-06-thumb.jpg",
+          "width": 1200,
+          "height": 1500,
+          "bytes": 309151
+        },
+        {
+          "id": "mushaf-07",
+          "file": "mushaf-07.jpg",
+          "thumb": "mushaf-07-thumb.jpg",
+          "width": 1200,
+          "height": 1600,
+          "bytes": 281969
+        },
+        {
+          "id": "mushaf-08",
+          "file": "mushaf-08.jpg",
+          "thumb": "mushaf-08-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 180787
+        },
+        {
+          "id": "mushaf-09",
+          "file": "mushaf-09.jpg",
+          "thumb": "mushaf-09-thumb.jpg",
+          "width": 1067,
+          "height": 1600,
+          "bytes": 137895
+        },
+        {
+          "id": "mushaf-11",
+          "file": "mushaf-11.jpg",
+          "thumb": "mushaf-11-thumb.jpg",
+          "width": 1125,
+          "height": 750,
+          "bytes": 132140
+        },
+        {
+          "id": "mushaf-12",
+          "file": "mushaf-12.jpg",
+          "thumb": "mushaf-12-thumb.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 135763
+        },
+        {
+          "id": "mushaf-13",
+          "file": "mushaf-13.jpg",
+          "thumb": "mushaf-13-thumb.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 86031
+        },
+        {
+          "id": "mushaf-14",
+          "file": "mushaf-14.jpg",
+          "thumb": "mushaf-14-thumb.jpg",
+          "width": 1200,
+          "height": 801,
+          "bytes": 152321
+        },
+        {
+          "id": "mushaf-15",
+          "file": "mushaf-15.jpg",
+          "thumb": "mushaf-15-thumb.jpg",
+          "width": 1200,
+          "height": 1500,
+          "bytes": 167548
+        },
+        {
+          "id": "mushaf-16",
+          "file": "mushaf-16.jpg",
+          "thumb": "mushaf-16-thumb.jpg",
+          "width": 900,
+          "height": 1600,
+          "bytes": 251366
         }
       ]
     }
